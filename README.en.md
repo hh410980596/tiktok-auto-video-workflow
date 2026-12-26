@@ -1,10 +1,12 @@
-# TikTok Shop Vietnam · Three-Station AI Video Workflow
+# TikTok Video Editing · Three-Station AI Video Workflow
 
 [简体中文](README.md) | English
 
-An agent-agnostic, file-based workflow for turning TikTok Shop Vietnam reference videos and a 100GB+ local footage library into localized Vietnamese short videos.
+An agent-agnostic, file-based workflow for turning TikTok reference videos and a 100GB+ local footage library into localized short videos.
 
-> **v0.2.0 status**: this repository contains the playbook, templates, and **11 core Python scripts** in `shared_scripts/` (see [docs/scripts.md](docs/scripts.md), written in Chinese). It is still not turnkey software, and the bundled scripts have documented gaps. Missing scripts can be generated from the [script contract](docs/script-contract.md).
+> **Scope**: the three-station skeleton, footage triage, draft review and safe-zone QA apply to TikTok short-video production in general. The complete worked example in this repository is **TikTok Shop Vietnam · children's skincare**. For another market / language / category, use the [market adaptation checklist](docs/market-adaptation.md).
+
+> **v0.3.0 status**: this repository contains the playbook, templates, and **11 core Python scripts** in `shared_scripts/` (see [docs/scripts.md](docs/scripts.md), written in Chinese). It is still not turnkey software, and the bundled scripts have documented gaps. Missing scripts can be generated from the [script contract](docs/script-contract.md).
 
 ## How it works
 
@@ -12,14 +14,14 @@ Three isolated agent sessions (Claude Code, Codex, Cursor, Gemini CLI, Antigravi
 
 | Station | What it does | Key outputs |
 |---|---|---|
-| 1 · Research & script | Break down 1–3 Vietnam reference videos; localize scripts to Vietnamese; design 3 hooks × 2 CTAs | shot requirements, `ab_scripts.json`, slang bank |
+| 1 · Research & script | Break down 1–3 reference videos; localize scripts to the target language (Vietnamese example); design 3 hooks × 2 CTAs | shot requirements, `ab_scripts.json`, slang bank |
 | 2 · Footage triage | Index 100GB+ of read-only source footage; batch contact sheets; grade Chinese-label spoilers A/B/C; cut 60fps selects | `media_index.csv`, selects, `durs.json`, reshoot list |
-| 3 · Voice & edit | Vietnamese TTS / alignment, six `job_spec` variants, CapCut / Jianying draft export or headless FFmpeg render, safe-zone QA, cover | final cuts, QA sheets, covers, version ledger |
+| 3 · Voice & edit | Local-language TTS / alignment (Vietnamese example), six `job_spec` variants, CapCut / Jianying draft export or headless FFmpeg render, safe-zone QA, cover | final cuts, QA sheets, covers, version ledger |
 
 ## Design highlights
 
 - **100GB+ safe workflow** — source footage stays read-only; index metadata first, review in batches of at most 50–80 clips, export only selected ranges.
-- **Vietnamese-first localization** — Whisper (`vi`), a four-pass rewrite process, locked north/south dialect, line breaks at Vietnamese word boundaries.
+- **Localization, with a Vietnamese worked example** — Whisper (`vi`), a four-pass rewrite process, locked north/south dialect, line breaks at Vietnamese word boundaries.
 - **Compliance built in** — medical / superlative / newborn claim red lines, A/B/C grading for visible Chinese labels, TikTok UI safe-zone QA.
 - **Draft before render** — review a 360×640@15fps draft first, then render 1080×1920@60fps; never slow down 24/30fps footage.
 - **Two export paths** — editable CapCut / Jianying 5.9.x drafts, or fully local headless batch rendering.
@@ -43,6 +45,7 @@ Three isolated agent sessions (Claude Code, Codex, Cursor, Gemini CLI, Antigravi
 - [docs/script-contract.md](docs/script-contract.md) — minimal CLI contract for shared scripts
 - [docs/scripts.md](docs/scripts.md) — bundled scripts, verification status and known limitations
 - [requirements.txt](requirements.txt) — Python dependencies for the bundled scripts
+- [docs/market-adaptation.md](docs/market-adaptation.md) — what to replace when moving to another market, language or category
 - [docs/safety-and-compliance.md](docs/safety-and-compliance.md) — scope, copyright, privacy and compliance notes
 - [templates/](templates/) — handoff templates and examples
 - [scripts/check_env.py](scripts/check_env.py) — read-only environment checker

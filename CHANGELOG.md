@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.0] - 2026-12-26
+
+### Changed
+
+- Repositioned the repository from a Vietnam-only workflow to a TikTok-wide video-editing workflow.
+- Renamed the GitHub repository to `tiktok-auto-video-workflow`.
+- Added [docs/market-adaptation.md](docs/market-adaptation.md): what to replace when changing market, language or category.
+- Generalized README / README.en / playbook / quickstart / safety / templates; Vietnam and children skincare are now clearly labelled as the worked example.
+- No script logic changes; only wording in `scripts/check_env.py` and the font downloader user agent.
+
 ## [0.2.0] - 2026-12-26
 
 ### Added

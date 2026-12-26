@@ -2,7 +2,7 @@
 
 三工位共用的 Python 脚本与字体。
 
-**v0.2.0 已收录 11 个核心脚本**（2026-12-26 从作者 WorkBuddy 导出中筛选）：
+**已收录 11 个核心脚本**（2026-12-26 从作者 WorkBuddy 导出中筛选）：
 
 `index_media.py`、`make_sheets.py`、`fine_sheet.py`、`export_clip.py`、`tts_vi.py`、`tighten_audio.py`、`export_jianying.py`、`render_viral.py`、`qa_summary.py`、`make_cover.py`、`version_ledger.py`
 

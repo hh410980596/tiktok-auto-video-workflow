@@ -31,7 +31,7 @@ def looks_like_ttf(data: bytes) -> bool:
 
 
 def fetch(url: str) -> bytes:
-    request = Request(url, headers={"User-Agent": "tiktok-vn-auto-video-workflow/0.1"})
+    request = Request(url, headers={"User-Agent": "tiktok-auto-video-workflow/0.3"})
     with urlopen(request, timeout=60) as response:  # noqa: S310 - fixed public URLs
         return response.read()
 

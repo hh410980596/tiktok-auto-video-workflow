@@ -1,6 +1,8 @@
 # 快速开始
 
 > 对应[完整手册](workflow-playbook.md)的第 0、5 章。新电脑第一次开工，先做这里的第 0 步。
+>
+> 默认命令按越南语 / 儿童护肤示例编写；换市场、语种或品类先看 [market-adaptation.md](market-adaptation.md)。
 
 ## 第 0 步：先自检
 
@@ -54,7 +56,7 @@ pip install scenedetect[opencv] faster-whisper
 
 **无需装任何额外重包。** 只用第一步的 `ffmpeg` + `pillow` + `numpy` 即可；严禁给工位 2 装 Whisper 或 TTS。
 
-### 工位 3 · 越语配音、草稿 / 自动混剪
+### 工位 3 · 本地语言配音、草稿 / 自动混剪
 
 ```bash
 pip install faster-whisper edge-tts
@@ -82,7 +84,7 @@ python3 scripts/fetch_fonts.py
 
 每次只让一个 Agent 干一个工位，防止上下文过载或秒数 / 脚本串台。分别新建对话，复制对应的启动词：
 
-- **工位 1（只拆越南爆款 & 写 A/B 脚本）**：
+- **工位 1（只拆爆款 & 写 A/B 脚本）**：
 
   `请先读 docs/workflow-playbook.md（即《三工位自动出片工作流》），本次你只担任【工位 1】，严格遵守职责边界和交接协议，不要执行其他工位。`
 
@@ -90,13 +92,13 @@ python3 scripts/fetch_fonts.py
 
   `请先读 docs/workflow-playbook.md（即《三工位自动出片工作流》），本次你只担任【工位 2】，严格遵守 100GB+ 防爆盘规则和 A/B/C 防穿帮分级，不要执行其他工位。`
 
-- **工位 3（只做越语配音、A/B 混剪 & 质检）**：
+- **工位 3（只做本地语言配音、A/B 混剪 & 质检）**：
 
   `请先读 docs/workflow-playbook.md（即《三工位自动出片工作流》），本次你只担任【工位 3】，严格基于工位 1 和工位 2 的交接文件开工，不要执行其他工位。`
 
 ## 第一轮接力顺序
 
-1. **工位 1**：给产品卖点、是否具备 0+ 新生儿资质、1–3 条越南对标爆款。产出镜头需求表与 A/B 脚本后，先过**人工闸口 1**。
+1. **工位 1**：给产品卖点、是否具备 0+ 新生儿资质、1–3 条对标爆款。产出镜头需求表与 A/B 脚本后，先过**人工闸口 1**。
 2. **工位 2**：给 `<RAW_MEDIA_ROOT>` 与 `<PROJECT_ROOT>`。先全盘建 `media_index.csv`，再让用户指定本批产品子目录；过**人工闸口 2**，交付精选清单 + 补拍清单。
 3. **新开空白会话 → 工位 3**：先说自己本机装的是 CapCut 还是剪映 5.9.x、`<DRAFT_ROOT>` 路径，再读交接文件。过**人工闸口 3**，选择出口 A（剪映 / CapCut 草稿）或出口 B（本地无头渲染）。
 4. 成片后跑 `qa_summary.py --safe_zone --check_anomalies` 与 `make_cover.py`，更新 `version_ledger.md`。

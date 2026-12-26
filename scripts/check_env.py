@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only environment check for the three-station TikTok VN workflow.
+"""Read-only environment check for the three-station TikTok video workflow.
 
 Run from the repository root:
     python3 scripts/check_env.py --station all
@@ -62,7 +62,7 @@ def main() -> int:
     args = parser.parse_args()
 
     ids = [1, 2, 3] if args.station == "all" else [int(args.station)]
-    print("TikTok 越南站 · 三工位工作流 — 环境自检（只读）")
+    print("TikTok 视频剪辑 · 三工位工作流 — 环境自检（只读）")
     print(f"Python {platform.python_version()}  ·  {platform.system()}  ·  {sys.executable}")
     print(f"项目根目录: {ROOT}")
 
