@@ -10,7 +10,7 @@
 
 > 适用于 Claude Code / Codex / Cursor / Gemini CLI / Antigravity 等 Agent，Windows 与 macOS 通用。
 >
-> **仓库现状**：目前收录的是规范、交接模板与目录契约，**不是一键出片的软件**。`shared_scripts/` 暂无内置实现，可按 [脚本自举合约](docs/script-contract.md) 由 Agent 现场生成，也欢迎社区 PR 补齐。
+> **仓库现状（v0.2.0）**：规范 + 交接模板 + **11 个核心 Python 脚本**（[脚本清单与兼容性说明](docs/scripts.md)）。仍**不是一键出片的软件**；脚本有已记录的差异与限制。缺失的脚本可按 [脚本自举合约](docs/script-contract.md) 由 Agent 现场生成。
 
 ## 这是什么
 
@@ -60,7 +60,7 @@ flowchart LR
    - 工位 1：请先读 `docs/workflow-playbook.md`，本次你只担任【工位 1】，严格遵守职责边界和交接协议，不要执行其他工位。
    - 工位 2：请先读 `docs/workflow-playbook.md`，本次你只担任【工位 2】，严格遵守 100GB+ 防爆盘规则和 A/B/C 防穿帮分级，不要执行其他工位。
    - 工位 3：请先读 `docs/workflow-playbook.md`，本次你只担任【工位 3】，严格基于工位 1 和工位 2 的交接文件开工，不要执行其他工位。
-4. 新电脑先跑 [环境自检](docs/quickstart.md)，确认后再按当前工位最小安装依赖。
+4. 新电脑先跑 [环境自检](docs/quickstart.md)，确认后再按当前工位最小安装依赖。要装齐 11 个核心脚本的依赖，可执行 `pip install -r requirements.txt`。
 
 ## 仓库导航
 
@@ -69,6 +69,8 @@ flowchart LR
 | [docs/workflow-playbook.md](docs/workflow-playbook.md) | 完整手册（真源）：公共规范、三工位规则、合规红线、安装与脚本合约 |
 | [docs/quickstart.md](docs/quickstart.md) | 环境自检、分平台安装、三个工位启动词 |
 | [docs/script-contract.md](docs/script-contract.md) | `shared_scripts/` 的最小 CLI 自举合约 |
+| [docs/scripts.md](docs/scripts.md) | 已收录的 11 个核心脚本、验证状态与已知限制 |
+| [requirements.txt](requirements.txt) | 核心脚本的 Python 依赖 |
 | [docs/safety-and-compliance.md](docs/safety-and-compliance.md) | 合规与使用边界、版权 / 隐私 / 密钥提醒 |
 | [templates/](templates/) | 镜头需求表、A/B 脚本、素材清单、补拍清单、产品配置档等模板 |
 | [scripts/check_env.py](scripts/check_env.py) | 只读环境自检脚本 |
@@ -80,10 +82,12 @@ flowchart LR
 ```text
 <PROJECT_ROOT>/
 ├── docs/workflow-playbook.md       # 完整手册（真源）
+├── docs/scripts.md                 # 已收录脚本 + 已知限制
 ├── templates/                      # 交接文件模板
+├── requirements.txt                # 核心脚本依赖
 ├── scripts/check_env.py            # 环境自检（只读）
 ├── config/product_profiles/        # 分产品参数档
-├── shared_scripts/                 # 公共 Python 脚本 + fonts/
+├── shared_scripts/                 # 11 个核心脚本 + fonts/
 ├── 01_拆解与脚本/                  # 工位 1 产出区
 ├── 02_素材库/                      # 工位 2 产出区
 └── 03_自动剪辑/                    # 工位 3 产出区
@@ -99,7 +103,7 @@ flowchart LR
 
 ## 来源
 
-本仓库整理自作者提供的原版工作流文档（2026-12-26 导出，原文 revision 11）。开源化时做了结构重组、路径适配与模板补充，手册正文保留原意。
+本仓库整理自作者提供的原版工作流文档（2026-12-26 导出，原文 revision 11）。开源化时做了结构重组、路径适配与模板补充，手册正文保留原意。脚本部分来自作者 2026-12-26 的 WorkBuddy 导出包（经筛选，仅收录 11 个核心脚本）。
 
 ## 贡献
 

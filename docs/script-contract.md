@@ -1,6 +1,6 @@
 # 脚本自举合约（shared_scripts）
 
-> 摘自[完整手册](workflow-playbook.md) 5.3 节。这里只约定最小 CLI 接口；**本仓库没有附带这些脚本的现成实现**。
+> 摘自[完整手册](workflow-playbook.md) 5.3 节。这里只约定最小 CLI 接口。**v0.2.0 已收录 11 个核心脚本**（见 [scripts.md](scripts.md)），本页其余脚本仍可按下面接口由当前工位现场生成。
 
 如果新电脑上 `<PROJECT_ROOT>/shared_scripts/` 为空（没有预先拷贝任何 `.py` 脚本），**当前工位 Agent 只需按下面约定的最小 CLI 接口现场生成本工位用到的脚本**，跑过 `python -m py_compile <script.py>` 后再对真实数据执行（不要生成其他工位的脚本）：
 
@@ -15,6 +15,8 @@
 | `render_viral.py` | 工位 3 | `--spec <job_spec.json> [--draft]` | 读 `job_spec.json`，按 `speed`（60fps 才准 `<1.0`）、`crop_x/y`、`Be Vietnam Pro` 字幕烧录与 `yuv420p` 导出；加 `--draft` 先出 `360x640 @15fps` 小文件审片 |
 | `qa_summary.py` | 工位 3 | `--input_dir <成片> --sheet_dir <qa> --safe_zone --check_anomalies` | 抽帧画上 TikTok UI 安全区框线，并检测黑帧与长静音异常 |
 | `make_cover.py` | 工位 3 | `--video <成片.mp4> --line1 ... --line2 ...` | 优先用无字幕干净底帧叠加 `Be Vietnam Pro` 越语封面字并同步归档 |
+
+> **v0.2.0 现状缺口**：作者导出中未找到 `rename_batch.py`、`extract_sheets.py`、`two_pass_render.py`、`batch_render.py`、`mix_sfx.py`；已在 [scripts.md](scripts.md) 中说明可替代方案与未实现功能。
 
 ## 使用建议
 

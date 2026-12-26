@@ -3,7 +3,7 @@
 > **用途**：本文件是可随身携带、跨电脑、跨 Agent（Claude Code / Codex / Cursor / Gemini CLI / Antigravity，Windows / macOS 通用）的**唯一工作流规范**。  
 > 把本文件放到**存有 100GB+ 原始素材的那台电脑**的项目根目录下，直接开 3 个互不干扰的 Agent 会话按工位接力执行——无需把 100GB 原片跨电脑上传。
 
-> **开源仓库说明**：本页是仓库收录的手册正文。仓库导航见 [README](../README.md)，首次环境准备见 [quickstart.md](quickstart.md)。手册里的相对路径均按仓库根目录（即 `<PROJECT_ROOT>`）计算。
+> **开源仓库说明**：本页是仓库收录的手册正文。仓库导航见 [README](../README.md)，首次环境准备见 [quickstart.md](quickstart.md)。手册里的相对路径均按仓库根目录（即 `<PROJECT_ROOT>`）计算。 v0.2.0 已收录 11 个核心脚本，现状与限制见 [scripts.md](scripts.md)。
 
 ---
 

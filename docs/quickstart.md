@@ -42,6 +42,8 @@ pip install pillow numpy
 
 ## 第二步：按工位只装自己那几个包（禁止全装）
 
+> 一次装齐 11 个核心脚本的依赖：`pip install -r requirements.txt`。下面的按工位命令仍适用于按需安装 / 工位 1 的切镜与拆解依赖。
+
 ### 工位 1 · 爆款拆解
 
 ```bash
@@ -100,4 +102,4 @@ python3 scripts/fetch_fonts.py
 4. 成片后跑 `qa_summary.py --safe_zone --check_anomalies` 与 `make_cover.py`，更新 `version_ledger.md`。
 5. 复盘反馈要经用户确认后回写 `config/product_profiles/<产品名>.md` 或手册 / 脚本。
 
-> 完整规则、合规红线与输出格式以[完整手册](workflow-playbook.md)为准。`shared_scripts/` 里没有预设脚本时，按[脚本自举合约](script-contract.md)由当前工位现场生成。
+> 完整规则、合规红线与输出格式以[完整手册](workflow-playbook.md)为准。`shared_scripts/` 已收录 11 个核心脚本（现状与限制见 [scripts.md](scripts.md)）；缺的脚本按[脚本自举合约](script-contract.md)由当前工位现场生成。

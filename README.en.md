@@ -4,7 +4,7 @@
 
 An agent-agnostic, file-based workflow for turning TikTok Shop Vietnam reference videos and a 100GB+ local footage library into localized Vietnamese short videos.
 
-> This repository is a **playbook, template pack and directory contract**, not turnkey editing software. The full playbook is currently written in Chinese. The `shared_scripts/` implementations are not bundled; agents generate them from the [script contract](docs/script-contract.md) or the community contributes them.
+> **v0.2.0 status**: this repository contains the playbook, templates, and **11 core Python scripts** in `shared_scripts/` (see [docs/scripts.md](docs/scripts.md), written in Chinese). It is still not turnkey software, and the bundled scripts have documented gaps. Missing scripts can be generated from the [script contract](docs/script-contract.md).
 
 ## How it works
 
@@ -41,6 +41,8 @@ Three isolated agent sessions (Claude Code, Codex, Cursor, Gemini CLI, Antigravi
 - [docs/workflow-playbook.md](docs/workflow-playbook.md) — complete source-of-truth playbook
 - [docs/quickstart.md](docs/quickstart.md) — environment check, install commands, startup prompts
 - [docs/script-contract.md](docs/script-contract.md) — minimal CLI contract for shared scripts
+- [docs/scripts.md](docs/scripts.md) — bundled scripts, verification status and known limitations
+- [requirements.txt](requirements.txt) — Python dependencies for the bundled scripts
 - [docs/safety-and-compliance.md](docs/safety-and-compliance.md) — scope, copyright, privacy and compliance notes
 - [templates/](templates/) — handoff templates and examples
 - [scripts/check_env.py](scripts/check_env.py) — read-only environment checker
