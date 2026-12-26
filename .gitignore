@@ -1,0 +1,51 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# Generated workflow outputs (kept out of Git by default)
+01_拆解与脚本/*
+!01_拆解与脚本/README.md
+02_素材库/*
+!02_素材库/README.md
+03_自动剪辑/*
+!03_自动剪辑/README.md
+config/product_profiles/*
+!config/product_profiles/README.md
+
+# Downloaded fonts
+shared_scripts/fonts/*
+!shared_scripts/fonts/README.md
+*.ttf
+*.otf
+
+# Media assets / render outputs
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.flac
+
+# Logs and scratch files
+*.log
+.cache/
+tmp/

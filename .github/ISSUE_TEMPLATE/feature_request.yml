@@ -1,0 +1,33 @@
+name: "💡 改进建议"
+description: 新模板、脚本实现、翻译或工作流改进
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议怎么做
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及范围
+      options:
+        - 文档
+        - 模板
+        - shared_scripts
+        - 翻译
+        - 合规词表
+        - 其他
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 依据 / 例子
+      description: 有数据、官方来源或真实使用场景更好（请脱敏）

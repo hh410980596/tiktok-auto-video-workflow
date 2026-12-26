@@ -1,0 +1,60 @@
+{
+  "product": "儿童护肤单品名",
+  "target_lang": "vi",
+  "dialect": "north",
+  "newborn_allowed": false,
+  "hooks": [
+    {
+      "id": "H1",
+      "angle": "痛点场景",
+      "vi_text": "...",
+      "zh_back": "...",
+      "target_dur_sec": 3.0,
+      "shot_ids": ["S01", "S02"]
+    },
+    {
+      "id": "H2",
+      "angle": "质地治愈微距特写",
+      "vi_text": "...",
+      "zh_back": "...",
+      "target_dur_sec": 3.0,
+      "shot_ids": ["S01", "S02"]
+    },
+    {
+      "id": "H3",
+      "angle": "宝妈反常识冲突",
+      "vi_text": "...",
+      "zh_back": "...",
+      "target_dur_sec": 3.0,
+      "shot_ids": ["S01", "S02"]
+    }
+  ],
+  "body": [
+    {
+      "id": "B1",
+      "stage": "产品演示",
+      "vi_text": "...",
+      "zh_back": "...",
+      "target_dur_sec": 12.0,
+      "shot_ids": ["S03", "S04", "S05"]
+    }
+  ],
+  "ctas": [
+    {
+      "id": "C1",
+      "angle": "紧迫福利引导",
+      "vi_text": "...",
+      "zh_back": "...",
+      "target_dur_sec": 4.0,
+      "shot_ids": ["S06"]
+    },
+    {
+      "id": "C2",
+      "angle": "信任背书 + 引导小黄车",
+      "vi_text": "...",
+      "zh_back": "...",
+      "target_dur_sec": 4.0,
+      "shot_ids": ["S06"]
+    }
+  ]
+}

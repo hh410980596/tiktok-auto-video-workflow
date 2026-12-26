@@ -1,0 +1,33 @@
+name: "🐛 文档 / 模板问题"
+description: 报告手册、模板或脚本合约中的错误
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请不要粘贴 API Key、Cookie、客户素材或个人信息。
+  - type: input
+    id: location
+    attributes:
+      label: 问题位置
+      description: 文件路径 + 章节 / 行号，或链接
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际情况
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望情况
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息
+      description: 复现方式、系统环境、相关证据（请脱敏）
